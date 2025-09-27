@@ -1,0 +1,532 @@
+.App {
+  text-align: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0a0a0f 0%, #1b1b29 40%, #4a3b74 75%, #e4d5aa 100%);
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Header container styling */
+.header-container {
+  position: absolute;
+  top: 20px;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+/* Header dialog button styling */
+.header-dialog-container {
+  z-index: 10;
+}
+
+/* Login and Signup Card Dialog Styling */
+.login-card-wrapper,
+.signup-card-wrapper {
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.login-card-wrapper .w-full.min-h-screen,
+.signup-card-wrapper .w-full.min-h-screen {
+  min-height: auto !important;
+}
+
+.login-card-wrapper .relative.min-h-screen,
+.signup-card-wrapper .relative.min-h-screen {
+  min-height: auto !important;
+  padding: 0 !important;
+}
+
+.login-card-wrapper .bg-white,
+.signup-card-wrapper .bg-white {
+  background: linear-gradient(180deg, #1a1a1a 0%, #0d0d0d 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 20px !important;
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.05) !important;
+}
+
+.login-card-wrapper .text-gray-900,
+.signup-card-wrapper .text-gray-900 {
+  color: white !important;
+}
+
+.login-card-wrapper .text-gray-600,
+.signup-card-wrapper .text-gray-600 {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.login-card-wrapper .bg-gray-100,
+.signup-card-wrapper .bg-gray-100 {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+.login-card-wrapper .border-gray-300,
+.signup-card-wrapper .border-gray-300 {
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.login-card-wrapper .placeholder-gray-500,
+.signup-card-wrapper .placeholder-gray-500 {
+  color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.login-card-wrapper .text-gray-500,
+.signup-card-wrapper .text-gray-500 {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+/* Dialog overlay and content styling */
+[data-slot="dialog-overlay"] {
+  background: rgba(0, 0, 0, 0.75) !important;
+}
+
+/* Gradient dialog styling */
+.glassmorphism-dialog,
+[data-slot="dialog-content"] {
+  background: linear-gradient(180deg, #1a1a1a 0%, #0d0d0d 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 20px !important;
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.05) !important;
+}
+
+/* Dialog header left alignment */
+[data-slot="dialog-header"] {
+  text-align: left !important;
+}
+
+/* Dialog footer spacing */
+[data-slot="dialog-footer"] {
+  margin-top: 1.5rem !important;
+}
+
+/* Simple close button - no background, no box */
+.custom-dialog-content [data-slot="dialog-close"],
+[data-slot="dialog-content"] [data-slot="dialog-close"],
+.custom-dialog-content [data-slot="dialog-close"]:hover,
+[data-slot="dialog-content"] [data-slot="dialog-close"]:hover,
+.custom-dialog-content [data-slot="dialog-close"]:focus,
+[data-slot="dialog-content"] [data-slot="dialog-close"]:focus {
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  min-width: auto !important;
+  min-height: auto !important;
+  position: absolute !important;
+  top: 1rem !important;
+  right: 1rem !important;
+  z-index: 50 !important;
+  cursor: pointer !important;
+  color: rgba(255, 255, 255, 0.7) !important;
+  font-size: 1.5rem !important;
+  font-weight: 300 !important;
+  line-height: 1 !important;
+  text-align: center !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: color 0.2s ease !important;
+}
+
+/* Simple X icon - clean and minimal */
+.custom-dialog-content [data-slot="dialog-close"] .close-x,
+[data-slot="dialog-content"] [data-slot="dialog-close"] .close-x,
+.custom-dialog-content [data-slot="dialog-close"]:hover .close-x,
+[data-slot="dialog-content"] [data-slot="dialog-close"]:hover .close-x {
+  color: rgba(255, 255, 255, 0.7) !important;
+  font-size: 1.5rem !important;
+  font-weight: 300 !important;
+  line-height: 1 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+  width: auto !important;
+  height: auto !important;
+  min-width: auto !important;
+  min-height: auto !important;
+  display: block !important;
+  text-align: center !important;
+  transition: color 0.2s ease !important;
+}
+
+/* ULTRA HIGH SPECIFICITY - Override everything */
+.custom-dialog-content [data-slot="dialog-content"] .close-x-text,
+[data-slot="dialog-content"] [data-slot="dialog-content"] .close-x-text,
+.custom-dialog-content [data-slot="dialog-content"] .close-x-text:hover,
+[data-slot="dialog-content"] [data-slot="dialog-content"] .close-x-text:hover {
+  color: rgba(255, 255, 255, 0.7) !important;
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  min-width: auto !important;
+  min-height: auto !important;
+  font-size: 1.5rem !important;
+  font-weight: 300 !important;
+  line-height: 1 !important;
+  text-align: center !important;
+  display: block !important;
+  position: static !important;
+  top: auto !important;
+  right: auto !important;
+  left: auto !important;
+  bottom: auto !important;
+  z-index: auto !important;
+  cursor: pointer !important;
+  transition: color 0.2s ease !important;
+}
+
+/* Remove any potential background or box styling */
+.custom-dialog-content [data-slot="dialog-close"]:before,
+[data-slot="dialog-content"] [data-slot="dialog-close"]:before,
+.custom-dialog-content [data-slot="dialog-close"]:after,
+[data-slot="dialog-content"] [data-slot="dialog-close"]:after {
+  display: none !important;
+  content: none !important;
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+/* Override any Tailwind classes that might conflict */
+.custom-dialog-content [data-slot="dialog-close"].absolute,
+[data-slot="dialog-content"] [data-slot="dialog-close"].absolute,
+.custom-dialog-content [data-slot="dialog-close"].top-4,
+[data-slot="dialog-content"] [data-slot="dialog-close"].top-4,
+.custom-dialog-content [data-slot="dialog-close"].right-4,
+[data-slot="dialog-content"] [data-slot="dialog-close"].right-4 {
+  position: absolute !important;
+  top: 1rem !important;
+  right: 1rem !important;
+}
+
+/* Custom dialog content styling with gradient background */
+.custom-dialog-content {
+  background: linear-gradient(180deg, #1a1a1a 0%, #0d0d0d 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 20px !important;
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.05) !important;
+  color: white !important;
+  padding: 2rem !important;
+  margin: 0 !important;
+  position: relative !important;
+  max-width: 500px !important;
+  width: 100% !important;
+  max-height: 90vh !important;
+  overflow-y: auto !important;
+}
+
+/* Ensure dialog content text is visible and left-aligned */
+.custom-dialog-content h2,
+.custom-dialog-content h3,
+.custom-dialog-content h4,
+.custom-dialog-content h5,
+.custom-dialog-content h6,
+.custom-dialog-content p,
+.custom-dialog-content span,
+.custom-dialog-content div {
+  color: white !important;
+  text-align: left !important;
+}
+
+/* Bold headline styling */
+.custom-dialog-content [data-slot="dialog-title"],
+[data-slot="dialog-content"] [data-slot="dialog-title"] {
+  color: white !important;
+  font-weight: 700 !important;
+  font-size: 1.5rem !important;
+  margin-bottom: 0.5rem !important;
+  text-align: left !important;
+}
+
+/* Lighter subline styling */
+.custom-dialog-content [data-slot="dialog-description"],
+[data-slot="dialog-content"] [data-slot="dialog-description"] {
+  color: rgba(255, 255, 255, 0.8) !important;
+  font-weight: 400 !important;
+  font-size: 1rem !important;
+  margin-bottom: 1.5rem !important;
+  text-align: left !important;
+}
+
+/* Dialog footer button styling */
+.dialog-cancel-btn {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  color: white !important;
+  padding: 0.75rem 1.5rem !important;
+  border-radius: 8px !important;
+  font-weight: 500 !important;
+  transition: all 0.2s ease !important;
+}
+
+.dialog-cancel-btn:hover {
+  background: rgba(255, 255, 255, 0.2) !important;
+  border-color: rgba(255, 255, 255, 0.3) !important;
+}
+
+/* Glassmorphism Log In Button */
+.custom-dialog-content .dialog-login-btn,
+[data-slot="dialog-content"] .dialog-login-btn,
+.custom-dialog-content .dialog-login-btn:hover,
+[data-slot="dialog-content"] .dialog-login-btn:hover,
+.custom-dialog-content .dialog-login-btn:focus,
+[data-slot="dialog-content"] .dialog-login-btn:focus {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.05) 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  color: white !important;
+  padding: 0.75rem 1.5rem !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  backdrop-filter: blur(10px) !important;
+  box-shadow: 
+    0 4px 15px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
+  transition: all 0.3s ease !important;
+  text-decoration: none !important;
+  display: inline-block !important;
+  text-align: center !important;
+  cursor: pointer !important;
+  outline: none !important;
+}
+
+.custom-dialog-content .dialog-login-btn:hover,
+[data-slot="dialog-content"] .dialog-login-btn:hover {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0.08) 100%) !important;
+  border-color: rgba(255, 255, 255, 0.3) !important;
+  box-shadow: 
+    0 6px 20px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2) !important;
+  transform: translateY(-1px) !important;
+}
+
+/* Neon Gradient Get Started Button */
+.custom-dialog-content .dialog-get-started-btn,
+[data-slot="dialog-content"] .dialog-get-started-btn,
+.custom-dialog-content .dialog-get-started-btn:hover,
+[data-slot="dialog-content"] .dialog-get-started-btn:hover,
+.custom-dialog-content .dialog-get-started-btn:focus,
+[data-slot="dialog-content"] .dialog-get-started-btn:focus {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  border: 1px solid rgba(102, 126, 234, 0.3) !important;
+  color: white !important;
+  padding: 0.75rem 1.5rem !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  box-shadow: 
+    0 4px 15px rgba(102, 126, 234, 0.3),
+    0 0 20px rgba(102, 126, 234, 0.2) !important;
+  transition: all 0.3s ease !important;
+  text-decoration: none !important;
+  display: inline-block !important;
+  text-align: center !important;
+  cursor: pointer !important;
+  outline: none !important;
+}
+
+.custom-dialog-content .dialog-get-started-btn:hover,
+[data-slot="dialog-content"] .dialog-get-started-btn:hover {
+  background: linear-gradient(135deg, #5a6fd8 0%, #6a4190 100%) !important;
+  border-color: rgba(102, 126, 234, 0.5) !important;
+  box-shadow: 
+    0 6px 20px rgba(102, 126, 234, 0.4),
+    0 0 30px rgba(102, 126, 234, 0.3) !important;
+  transform: translateY(-1px) !important;
+}
+
+/* Ensure dialog trigger is clickable */
+.dialog-trigger {
+  pointer-events: auto !important;
+}
+
+/* Debug styles to make sure dialog is visible */
+[data-slot="dialog-overlay"] {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  z-index: 40 !important;
+}
+
+/* Override any conflicting styles */
+[data-slot="dialog-content"] {
+  position: fixed !important;
+  top: 50% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  z-index: 50 !important;
+}
+
+/* Ensure all text elements are visible */
+[data-slot="dialog-content"] * {
+  visibility: visible !important;
+}
+
+/* Override any hidden or invisible states */
+[data-slot="dialog-content"] h1,
+[data-slot="dialog-content"] h2,
+[data-slot="dialog-content"] h3,
+[data-slot="dialog-content"] h4,
+[data-slot="dialog-content"] h5,
+[data-slot="dialog-content"] h6,
+[data-slot="dialog-content"] p,
+[data-slot="dialog-content"] span,
+[data-slot="dialog-content"] div {
+  visibility: visible !important;
+  opacity: 1 !important;
+  display: block !important;
+}
+
+/* Ensure the rotating text content is properly contained */
+.rotating-text-container .text-rotate {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  height: 1.2em;
+}
+
+/* Enhanced animation for smoother transitions */
+.rotating-text-container .text-rotate-element {
+  transform-origin: center;
+  transition: transform 0.5s ease-in-out;
+}
+
+/* Simple close X text - no button wrapper */
+.close-x-text {
+  color: rgba(255, 255, 255, 0.7) !important;
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  min-width: auto !important;
+  min-height: auto !important;
+  font-size: 1.5rem !important;
+  font-weight: 300 !important;
+  line-height: 1 !important;
+  text-align: center !important;
+  display: block !important;
+  position: static !important;
+  top: auto !important;
+  right: auto !important;
+  left: auto !important;
+  bottom: auto !important;
+  z-index: auto !important;
+  cursor: pointer !important;
+  transition: color 0.2s ease !important;
+}
+
+/* Force glassmorphism login button styling - highest specificity */
+.custom-dialog-content button.dialog-login-btn,
+[data-slot="dialog-content"] button.dialog-login-btn,
+.custom-dialog-content button.dialog-login-btn:hover,
+[data-slot="dialog-content"] button.dialog-login-btn:hover,
+.custom-dialog-content button.dialog-login-btn:focus,
+[data-slot="dialog-content"] button.dialog-login-btn:focus {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.05) 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  color: white !important;
+  padding: 0.75rem 1.5rem !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  backdrop-filter: blur(10px) !important;
+  box-shadow: 
+    0 4px 15px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
+  transition: all 0.3s ease !important;
+  text-decoration: none !important;
+  display: inline-block !important;
+  text-align: center !important;
+  cursor: pointer !important;
+  outline: none !important;
+}
+
+/* Force neon gradient get started button styling - highest specificity */
+.custom-dialog-content button.dialog-get-started-btn,
+[data-slot="dialog-content"] button.dialog-get-started-btn,
+.custom-dialog-content button.dialog-get-started-btn:hover,
+[data-slot="dialog-content"] button.dialog-get-started-btn:hover,
+.custom-dialog-content button.dialog-get-started-btn:focus,
+[data-slot="dialog-content"] button.dialog-get-started-btn:focus {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  border: 1px solid rgba(102, 126, 234, 0.3) !important;
+  color: white !important;
+  padding: 0.75rem 1.5rem !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  box-shadow: 
+    0 4px 15px rgba(102, 126, 234, 0.3),
+    0 0 20px rgba(102, 126, 234, 0.2) !important;
+  transition: all 0.3s ease !important;
+  text-decoration: none !important;
+  display: inline-block !important;
+  text-align: center !important;
+  cursor: pointer !important;
+  outline: none !important;
+}
+
+/* Force simple close button - highest specificity to override everything */
+.custom-dialog-content [data-slot="dialog-close"],
+[data-slot="dialog-content"] [data-slot="dialog-close"],
+.custom-dialog-content [data-slot="dialog-close"]:hover,
+[data-slot="dialog-content"] [data-slot="dialog-close"]:hover,
+.custom-dialog-content [data-slot="dialog-close"]:focus,
+[data-slot="dialog-content"] [data-slot="dialog-close"]:focus {
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  min-width: auto !important;
+  min-height: auto !important;
+  position: absolute !important;
+  top: 1rem !important;
+  right: 1rem !important;
+  z-index: 50 !important;
+  cursor: pointer !important;
+  color: rgba(255, 255, 255, 0.7) !important;
+  font-size: 1.5rem !important;
+  font-weight: 300 !important;
+  line-height: 1 !important;
+  text-align: center !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: color 0.2s ease !important;
+}

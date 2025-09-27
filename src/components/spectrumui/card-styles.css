@@ -59,22 +59,22 @@
   color: rgba(255, 255, 255, 0.7) !important;
 }
 
-.login-card-wrapper .focus\\:border-gray-500:focus,
-.signup-card-wrapper .focus\\:border-gray-500:focus {
+.login-card-wrapper .focus\:border-gray-500:focus,
+.signup-card-wrapper .focus\:border-gray-500:focus {
   border-color: rgba(255, 255, 255, 0.4) !important;
 }
 
-.login-card-wrapper .dark\\:focus\\:border-white\\/40:focus,
-.signup-card-wrapper .dark\\:focus\\:border-white\\/40:focus {
+.login-card-wrapper .dark\:focus\:border-white\/40:focus,
+.signup-card-wrapper .dark\:focus\:border-white\/40:focus {
   border-color: rgba(255, 255, 255, 0.4) !important;
 }
 
-.login-card-wrapper .hover\\:bg-gray-200:hover,
-.signup-card-wrapper .hover\\:bg-gray-200:hover {
+.login-card-wrapper .hover\:bg-gray-200:hover,
+.signup-card-wrapper .hover\:bg-gray-200:hover {
   background: rgba(255, 255, 255, 0.15) !important;
 }
 
-.login-card-wrapper .dark\\:hover\\:bg-black\\/60:hover,
-.signup-card-wrapper .dark\\:hover\\:bg-black\\/60:hover {
+.login-card-wrapper .dark\:hover\:bg-black\/60:hover,
+.signup-card-wrapper .dark\:hover\:bg-black\/60:hover {
   background: rgba(0, 0, 0, 0.3) !important;
 }

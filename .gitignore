@@ -6,8 +6,7 @@
 # Testing
 /coverage
 
-# Production
-/build
+
 
 # Misc
 .DS_Store
@@ -45,8 +44,7 @@ bower_components
 # node-waf configuration
 .lock-wscript
 
-# Compiled binary addons (https://nodejs.org/api/addons.html)
-build/Release
+
 
 # Dependency directories
 node_modules/
@@ -92,6 +90,9 @@ typings/
 
 # vuepress build output
 .vuepress/dist
+
+# React build output (commented out to allow build files in repo)
+# /build
 
 # Serverless directories
 .serverless/
