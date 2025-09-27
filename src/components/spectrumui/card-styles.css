@@ -1,0 +1,80 @@
+/* Login and Signup Card Dialog Styling */
+.login-card-wrapper,
+.signup-card-wrapper {
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.login-card-wrapper .w-full.min-h-screen,
+.signup-card-wrapper .w-full.min-h-screen {
+  min-height: auto !important;
+}
+
+.login-card-wrapper .relative.min-h-screen,
+.signup-card-wrapper .relative.min-h-screen {
+  min-height: auto !important;
+  padding: 0 !important;
+}
+
+.login-card-wrapper .bg-white,
+.signup-card-wrapper .bg-white {
+  background: linear-gradient(180deg, #1a1a1a 0%, #0d0d0d 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 20px !important;
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.05) !important;
+}
+
+.login-card-wrapper .text-gray-900,
+.signup-card-wrapper .text-gray-900 {
+  color: white !important;
+}
+
+.login-card-wrapper .text-gray-600,
+.signup-card-wrapper .text-gray-600 {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.login-card-wrapper .bg-gray-100,
+.signup-card-wrapper .bg-gray-100 {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+.login-card-wrapper .border-gray-300,
+.signup-card-wrapper .border-gray-300 {
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.login-card-wrapper .placeholder-gray-500,
+.signup-card-wrapper .placeholder-gray-500 {
+  color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.login-card-wrapper .text-gray-500,
+.signup-card-wrapper .text-gray-500 {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.login-card-wrapper .focus\\:border-gray-500:focus,
+.signup-card-wrapper .focus\\:border-gray-500:focus {
+  border-color: rgba(255, 255, 255, 0.4) !important;
+}
+
+.login-card-wrapper .dark\\:focus\\:border-white\\/40:focus,
+.signup-card-wrapper .dark\\:focus\\:border-white\\/40:focus {
+  border-color: rgba(255, 255, 255, 0.4) !important;
+}
+
+.login-card-wrapper .hover\\:bg-gray-200:hover,
+.signup-card-wrapper .hover\\:bg-gray-200:hover {
+  background: rgba(255, 255, 255, 0.15) !important;
+}
+
+.login-card-wrapper .dark\\:hover\\:bg-black\\/60:hover,
+.signup-card-wrapper .dark\\:hover\\:bg-black\\/60:hover {
+  background: rgba(0, 0, 0, 0.3) !important;
+}
